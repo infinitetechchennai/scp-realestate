@@ -228,23 +228,28 @@ export const LoginPage: React.FC = () => {
           </div>
 
           <h1 className="text-4xl font-black !text-white leading-tight mb-4">
-            Master Plan & Plot<br />
+            Interactive Plot Layout<br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-300">
-              Booking Management
+              &amp; Booking System
             </span>
           </h1>
-          <p className="text-slate-300 text-sm leading-relaxed max-w-md">
-            Manage your entire real estate plot inventory, real-time master layouts, multi-tier booking pipelines, channel partners, and transaction audit trails in one platform.
+          <p className="text-slate-300 text-sm leading-relaxed max-w-md mb-6">
+            Explore live master-plan layouts, check plot availability in real time, and manage bookings seamlessly from one unified portal.
           </p>
 
-          <div className="mt-8 p-4 bg-sky-950/40 rounded-2xl border border-sky-800/40 text-xs text-sky-200 space-y-2 max-w-md">
-            <div className="flex items-center gap-2 font-bold text-white">
-              <Shield size={16} className="text-sky-400" />
-              <span>PostgreSQL & FastAPI Connected</span>
+          {/* Plot Layout Design Preview */}
+          <div className="bg-white/5 border border-white/10 rounded-2xl p-3 backdrop-blur-sm max-w-md">
+            <div className="flex items-center justify-between mb-2 px-1">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">Master Plan Plot Layout</span>
+              <span className="text-[10px] text-slate-300">Live Inventory View</span>
             </div>
-            <p className="text-[11px] text-slate-300">
-              All channel partner accounts, KYC documents (Aadhaar & PAN), and booking transactions are synced live with your PostgreSQL database.
-            </p>
+            <div className="rounded-xl overflow-hidden border border-white/15">
+              <img
+                src="/plot-layout.jpg"
+                alt="Master Plan Plot Layout"
+                className="w-full h-48 object-cover"
+              />
+            </div>
           </div>
         </div>
 
@@ -264,8 +269,12 @@ export const LoginPage: React.FC = () => {
       </div>
 
       {/* Right panel (Forms) */}
-      <div className="flex-1 flex justify-center p-6 md:p-10 lg:py-12 bg-white overflow-y-auto h-screen">
-        <div className="w-full max-w-lg my-auto bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <div className="flex-1 flex flex-col items-center justify-center p-6 md:p-10 lg:py-12 bg-white overflow-y-auto h-screen">
+        <div className="w-full max-w-lg text-center mb-5">
+          <h2 className="text-2xl font-black text-slate-900 tracking-tight">Plot Booking Management</h2>
+          <p className="text-xs font-medium text-slate-500 mt-1">Real Estate Inventory &amp; Partner Portal</p>
+        </div>
+        <div className="w-full max-w-lg bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
           {/* Mobile Logo */}
           <div className="mb-6 lg:hidden">
             <div className="inline-block bg-white border border-slate-200 rounded-xl p-2 shadow-sm">
