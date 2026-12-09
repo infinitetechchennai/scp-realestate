@@ -95,11 +95,11 @@ export const Sidebar: React.FC<SidebarProps> = ({
         )}>
           {collapsed ? (
             <div className="w-10 h-10 rounded-xl overflow-hidden flex items-center justify-center p-1 bg-white shadow-md border border-white/20">
-              <img src="/logo.jpeg" alt="SCP Logo" className="w-full h-full object-contain" />
+              <img src="/logo.png" alt="SCP Logo" className="w-full h-full object-contain" />
             </div>
           ) : (
             <div className="w-full bg-white rounded-xl py-1.5 px-3 flex items-center justify-center shadow-md border border-white/30">
-              <img src="/logo.jpeg" alt="Seven Circle Property Developers" className="w-full h-8 object-contain" />
+              <img src="/logo.png" alt="Seven Circle Property Developers" className="w-full h-8 object-contain" />
             </div>
           )}
         </div>
@@ -217,7 +217,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       >
         <div className="flex items-center justify-between px-3 py-2.5 border-b border-[#131f37] flex-shrink-0">
           <div className="bg-white rounded-xl py-1 px-2 flex items-center justify-center shadow-sm w-40">
-            <img src="/logo.jpeg" alt="Seven Circle Property Developers" className="w-full h-7 object-contain" />
+            <img src="/logo.png" alt="Seven Circle Property Developers" className="w-full h-7 object-contain" />
           </div>
           <button onClick={onMobileClose} className="text-slate-400 hover:text-white p-1">
             <X size={18} />

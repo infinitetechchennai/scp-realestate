@@ -223,11 +223,11 @@ export const LoginPage: React.FC = () => {
         <div className="relative z-10">
           <div className="mb-10">
             <div className="inline-block bg-white rounded-2xl p-3 shadow-xl border border-white/20">
-              <img src="/logo.jpeg" alt="Seven Circle Property Developers" className="h-12 w-auto object-contain" />
+              <img src="/logo.png" alt="Seven Circle Property Developers" className="h-12 w-auto object-contain" />
             </div>
           </div>
 
-          <h1 className="text-4xl font-black text-white leading-tight mb-4">
+          <h1 className="text-4xl font-black !text-white leading-tight mb-4">
             Master Plan & Plot<br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-300">
               Booking Management
@@ -265,11 +265,11 @@ export const LoginPage: React.FC = () => {
 
       {/* Right panel (Forms) */}
       <div className="flex-1 flex justify-center p-6 md:p-10 lg:py-12 bg-white overflow-y-auto h-screen">
-        <div className="w-full max-w-lg py-6 my-auto">
+        <div className="w-full max-w-lg my-auto bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
           {/* Mobile Logo */}
           <div className="mb-6 lg:hidden">
             <div className="inline-block bg-white border border-slate-200 rounded-xl p-2 shadow-sm">
-              <img src="/logo.jpeg" alt="Seven Circle Property Developers" className="h-10 w-auto object-contain" />
+              <img src="/logo.png" alt="Seven Circle Property Developers" className="h-10 w-auto object-contain" />
             </div>
           </div>
 
